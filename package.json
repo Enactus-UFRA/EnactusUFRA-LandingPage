@@ -1,0 +1,9 @@
+{
+  "name": "enactus-ufra",
+  "private": true,
+  "workspaces": ["apps/*"],
+  "scripts": {
+    "dev": "npm run dev --workspace web",
+    "build": "npm run build --workspace web"
+  }
+}
