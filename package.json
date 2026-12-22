@@ -3,7 +3,10 @@
   "private": true,
   "workspaces": ["apps/*"],
   "scripts": {
-    "dev": "npm run dev --workspace web",
+    "dev": "concurrently -n web,api -c cyan,yellow \"npm run dev --workspace web\" \"npm run dev --workspace api\"",
     "build": "npm run build --workspace web"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
   }
 }
